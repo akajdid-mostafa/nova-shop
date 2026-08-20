@@ -14,7 +14,7 @@
 
   <br/>
 
-  [![Live Demo](https://img.shields.io/badge/Live_Demo-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](#) &nbsp;
+  [![Live Demo](https://img.shields.io/badge/Live_Demo-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://novashoop.netlify.app) &nbsp;
   [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://akajdidm.vercel.app) &nbsp;
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-akajdid) &nbsp;
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mostafaakajdid6@gmail.com) &nbsp;
